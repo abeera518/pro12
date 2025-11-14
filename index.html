@@ -38,6 +38,11 @@
             <div class="row">
                 <input type="button" value="CLEAR" onclick="clearScreen()" id="clear" class="clear-button" />
             </div>
+            <div classs="del"></div>
+            <div class="bottom-buttons">
+               
+                <input type="button" value="DEL" onclick="deleteLastCharacter()" class="delete-button" />   
+                </div>
         </div>
     </div>
     <form name="myform" id="form1"onsubmit="validationform()">
@@ -92,7 +97,10 @@ function calculateResult() {
             function clearScreen() {
                 document.getElementById("result").value = "";
             }
-
+function deleteLastCharacter() {
+                var screenValue = document.getElementById("result").value;
+                document.getElementById("result").value = screenValue.slice(0, -1);
+            }   
 
         </script>
     </form>
