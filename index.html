@@ -52,13 +52,13 @@
         <p id="message>"></p>
         </form>
         age:<input type="number" name="age" id="age" min="18" max="60" required>
+
    
         <input type="number" name="num1" id="num1" max="100" min="10" required>
-        <button type="button" onclick="myfuction()"> click ok</button>
-        <p id="result"></p>
-        <a herf="calculator.html">calculator</a>
+        
         <script>
            
+
             function validationform() {
                 var x = document.forms["myform"][" firstname"].value;
                 if (x == "") {
@@ -101,6 +101,7 @@ function deleteLastCharacter() {
                 var screenValue = document.getElementById("result").value;
                 document.getElementById("result").value = screenValue.slice(0, -1);
             }   
+            
 
         </script>
     </form>

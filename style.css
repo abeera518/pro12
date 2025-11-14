@@ -109,3 +109,16 @@ a {
     background-color: rgb(188, 199, 41);
     width: 97.5%;
 }
+.form1{
+    margin-bottom: 150px;
+    background-color: rgb(26, 172, 26);
+    padding: 100px;
+    border-radius: 50px;
+}
+.form2{
+    margin-bottom: 150px;
+    background-color: rgb(43, 18, 184);
+    padding: 100px;
+    border-radius: 50px;
+    color: brown;
+}
